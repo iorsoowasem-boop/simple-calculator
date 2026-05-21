@@ -1,0 +1,55 @@
+# Simple Calculator Program
+
+# Function for addition
+def add(number1, number2):
+    return number1 + number2
+
+# Function for subtraction
+def subtract(number1, number2):
+    return number1 - number2
+
+# Function for multiplication
+def multiply(number1, number2):
+    return number1 * number2
+
+# Function for division
+def divide(number1, number2):
+
+    # Handle division by zero
+    if number2 == 0:
+        return "Error! Division by zero is not allowed."
+
+    return number1 / number2
+
+
+# Display menu
+print("1. Addition")
+print("2. Subtraction")
+print("3. Multiplication")
+print("4. Division")
+
+# User selects operation
+operation = input("Choose operation: ")
+
+# User enters numbers
+first_number = float(input("Enter first number: "))
+second_number = float(input("Enter second number: "))
+
+# Perform calculation
+if operation == "1":
+    result = add(first_number, second_number)
+
+elif operation == "2":
+    result = subtract(first_number, second_number)
+
+elif operation == "3":
+    result = multiply(first_number, second_number)
+
+elif operation == "4":
+    result = divide(first_number, second_number)
+
+else:
+    result = "Invalid operation selected."
+
+# Display result
+print("Result =", result)
